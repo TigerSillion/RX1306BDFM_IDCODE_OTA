@@ -1,0 +1,106 @@
+Renesas Optimizing Linker (V3.04.00 )             06-Feb-2026 15:31:35
+
+*** Options ***
+
+-MAKEUD=DefaultBuild\RX1306BDFM_IDCODE_OTA.lk.ud
+-subcommand=DefaultBuild\RX1306BDFM_IDCODE_OTA.clnk
+-library=DefaultBuild\RX1306BDFM_IDCODE_OTA.lib
+-input=DefaultBuild\RX1306BDFM_IDCODE_OTA.obj
+-input=DefaultBuild\r_cg_hardware_setup.obj
+-input=DefaultBuild\r_smc_cgc.obj
+-input=DefaultBuild\r_smc_cgc_user.obj
+-input=DefaultBuild\r_smc_interrupt.obj
+-input=DefaultBuild\hwsetup.obj
+-input=DefaultBuild\dbsct.obj
+-input=DefaultBuild\lowlvl.obj
+-input=DefaultBuild\lowsrc.obj
+-input=DefaultBuild\mcu_locks.obj
+-input=DefaultBuild\resetprg.obj
+-input=DefaultBuild\r_bsp_common.obj
+-input=DefaultBuild\r_bsp_cpu.obj
+-input=DefaultBuild\r_bsp_interrupts.obj
+-input=DefaultBuild\r_bsp_locking.obj
+-input=DefaultBuild\r_bsp_mcu_startup.obj
+-input=DefaultBuild\r_bsp_software_interrupt.obj
+-input=DefaultBuild\r_rx_intrinsic_functions.obj
+-input=DefaultBuild\sbrk.obj
+-input=DefaultBuild\mcu_clocks.obj
+-input=DefaultBuild\mcu_init.obj
+-input=DefaultBuild\mcu_interrupts.obj
+-input=DefaultBuild\vecttbl.obj
+-input=DefaultBuild\r_flash_fcu.obj
+-input=DefaultBuild\r_flash_group.obj
+-input=DefaultBuild\r_flash_nofcu.obj
+-input=DefaultBuild\r_flash_rx.obj
+-input=DefaultBuild\r_flash_type1.obj
+-input=DefaultBuild\r_flash_type3.obj
+-input=DefaultBuild\r_flash_type4.obj
+-input=DefaultBuild\r_flash_type5.obj
+-input=DefaultBuild\Pin.obj
+-noprelink
+-output=DefaultBuild\RX1306BDFM_IDCODE_OTA.abs
+-vect=_undefined_interrupt_source_isr
+-list=DefaultBuild\RX1306BDFM_IDCODE_OTA.map
+-nooptimize
+-start=B_1,R_1,B_2,R_2,B,R,SU,SI,RPFRAM/00000004,PResetPRG/0FFFC0000,C_1,C_2,C,C$DSEC,C$BSEC,C$VECT,D_1,D_2,D,P,W_1,W_2,W,L,PFRAM/0FFFC0100,FIXEDVECT/FFFFFF80
+-rom=D=R,D_1=R_1,D_2=R_2,PFRAM=RPFRAM
+-nologo
+-end
+
+*** Error information ***
+
+*** Mapping List ***
+
+SECTION                            START      END         SIZE   ALIGN
+B_1
+                                  00000004  0000082b       828   1
+R_1
+                                  0000082c  0000087c        51   1
+B_2
+                                  0000087e  00000887         a   2
+R_2
+                                  00000888  00000888         0   1
+B
+                                  00000888  00000e07       580   4
+R
+                                  00000e08  00000f27       120   4
+SU
+                                  00000f28  00001327       400   4
+SI
+                                  00001328  00001427       100   4
+RPFRAM
+                                  00001428  00001e48       a21   1
+PResetPRG
+                                  fffc0000  fffc0045        46   1
+C_1
+                                  fffc0100  fffc0100         0   1
+C_2
+                                  fffc0100  fffc0107         8   2
+C
+                                  fffc0108  fffc017f        78   4
+C$DSEC
+                                  fffc0180  fffc01a3        24   4
+C$BSEC
+                                  fffc01a4  fffc01bb        18   4
+C$VECT
+                                  fffc01bc  fffc05bb       400   4
+D_1
+                                  fffc05bc  fffc060c        51   1
+D_2
+                                  fffc060d  fffc060d         0   1
+D
+                                  fffc0610  fffc072f       120   4
+P
+                                  fffc0730  fffc177c      104d   1
+W_1
+                                  fffc177d  fffc178c        10   1
+W_2
+                                  fffc178e  fffc178e         0   2
+W
+                                  fffc1790  fffc1790         0   4
+L
+                                  fffc1790  fffc17e5        56   4
+PFRAM
+                                  fffc17e6  fffc2206       a21   1
+FIXEDVECT
+                                  ffffff80  ffffffff        80   4

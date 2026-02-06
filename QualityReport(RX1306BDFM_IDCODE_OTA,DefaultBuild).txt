@@ -1,0 +1,282 @@
+QualityReport
+2026年2月6日 15:31:36
+
+------ Start build(RX1306BDFM_IDCODE_OTA, DefaultBuild) ------
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\general\r_smc_interrupt.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\r_smc_interrupt.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_53786633a92e4342b75f649e86211713liabsmb1.ttt
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\general\r_smc_cgc.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\r_smc_cgc.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_4dda328400bf42e69c5e28ed35dee6382cyz1a5w.ljy
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_bsp\mcu\all\lowlvl.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\lowlvl.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_1113f06c6f9b42449fa3edb80c1f9223wjqxyrw2.ddc
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_bsp\mcu\all\r_bsp_common.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\r_bsp_common.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_46572345db224e32a4a3fbc307fc873dg3fryjew.hoz
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_bsp\mcu\all\r_bsp_mcu_startup.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\r_bsp_mcu_startup.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_0443e1d2742d46bfbb8eec0c22c6f02fdk42on5k.0xw
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_bsp\mcu\rx130\mcu_clocks.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\mcu_clocks.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_502e79c7b6a2409c8e92f9179cc4ef310bojaafy.lfn
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_flash_rx\src\r_flash_fcu.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\r_flash_fcu.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_cc8ac37e73884e199572ec24fc2ff6a2yyy1ty3z.lxo
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_flash_rx\src\flash_type_1\r_flash_type1.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\r_flash_type1.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_89a0d80578f144d787bbcd2e60112840d1wdgkp1.ydr
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_bsp\mcu\all\lowsrc.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\lowsrc.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_750194345f6a40f581db5b69a7d41c09ezg20eso.tby
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\general\r_smc_cgc_user.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\r_smc_cgc_user.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_27cbbc4180ce4512a6da1473ffcf121dk0mjdskh.1ua
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_bsp\mcu\all\r_bsp_cpu.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\r_bsp_cpu.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_1d8bec3f3cbc4a26b67b2d4aecf33cf6ffczwce2.nui
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_bsp\mcu\all\r_bsp_software_interrupt.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\r_bsp_software_interrupt.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_93078a7dfe5544339c6e22a769505e4f2nrgklqz.omu
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_flash_rx\src\flash_type_3\r_flash_type3.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\r_flash_type3.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_800f22c755d44e62a27bd3f3a4e57d39zsu1prdj.3uk
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_bsp\mcu\rx130\mcu_init.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\mcu_init.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_1a6aae842ed744f29212ed6134e26dd12npujfmd.og4
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\general\r_cg_hardware_setup.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\r_cg_hardware_setup.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_31e66f9d18304749b10f667c81b23d92toydtsgf.pi1
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_flash_rx\src\r_flash_group.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\r_flash_group.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_585ef6667dc84205b049ed729c58af8fnlbnk1yn.gv1
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_bsp\mcu\all\mcu_locks.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\mcu_locks.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_30ff7848e8084a8989dc73f95616ee73lzm5wqkf.rfx
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_bsp\mcu\all\dbsct.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\dbsct.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_fa47b485ed5a40ad9d67e5fce8912af63rwyyqon.t0t
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_flash_rx\src\flash_type_4\r_flash_type4.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\r_flash_type4.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_af70a62873af440590c8d96ac9f06d52x2kipt0j.tz5
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_flash_rx\src\r_flash_nofcu.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\r_flash_nofcu.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_2f952675aafd48b2a7dad344c2070c8cgbarna1n.1o4
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_bsp\mcu\all\r_bsp_interrupts.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\r_bsp_interrupts.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_d1af7f9e4e1441c0ba58a7ddf05c5856aqxvrsaq.zl1
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_bsp\mcu\all\resetprg.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\resetprg.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_75b37cec4ee04e0187797b4d35e2ccedtyxdeswi.cj4
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_bsp\board\generic_rx130\hwsetup.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\hwsetup.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_e7cf7434cd014eb0a0ea556a34049d48lrnkz341.x4e
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_bsp\mcu\all\r_bsp_locking.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\r_bsp_locking.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_73dfd023a956440d8d78261c96f1699bu0bcvhsd.biv
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_bsp\mcu\all\r_rx_intrinsic_functions.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\r_rx_intrinsic_functions.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_3b75120d96c04c779471b10aa774892f4qyakayj.1rj
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_bsp\mcu\rx130\mcu_interrupts.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\mcu_interrupts.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_a5cede4bdd974a81b2c828ead70a82aasnh024p1.1t2
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_bsp\mcu\all\sbrk.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\sbrk.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_f004d602b3df4f4fb366863b47545a2arvnlwvdv.2i3
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_bsp\mcu\rx130\vecttbl.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\vecttbl.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_4f06108f3b7149f898c332fb3100cc49wnvvdaa3.lak
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_flash_rx\src\r_flash_rx.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\r_flash_rx.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_c91caf12c51243a7a3d4cae5387e6721bhf1qtkh.tp0
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_flash_rx\src\flash_type_5\r_flash_type5.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\r_flash_type5.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_205b804731784efa86bbf2fdc4db1189zapglbvj.dl4
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\ccrx.exe src\smc_gen\r_pincfg\Pin.c -isa=rxv1 -nofpu -lang=c99 -include=src\smc_gen\r_pincfg -include=src\smc_gen\r_flash_rx\src\targets\rx130 -include=src\smc_gen\r_flash_rx\src\flash_type_5 -include=src\smc_gen\r_flash_rx\src\flash_type_4 -include=src\smc_gen\r_flash_rx\src\flash_type_3 -include=src\smc_gen\r_flash_rx\src\flash_type_1 -include=src\smc_gen\r_flash_rx\src -include=src\smc_gen\r_flash_rx -include=src\smc_gen\r_config -include=src\smc_gen\r_bsp\mcu\rx130\register_access\ccrx -include=src\smc_gen\r_bsp\mcu\rx130 -include=src\smc_gen\r_bsp\mcu\all -include=src\smc_gen\r_bsp\board\user -include=src\smc_gen\r_bsp\board\generic_rx130 -include=src\smc_gen\r_bsp -include=src\smc_gen\general -output=obj=DefaultBuild\Pin.obj -debug -g_line -nologo -MAKEUD=DefaultBuild -exec_time=C:\Users\a5140073\AppData\Local\Temp\CSPlusBuildTool_037f72f8ee804c23b96dd9b4fd1944e5xmgbmzjh.knd
+C:\Renesas\csp_v811\CS+\CC\CC-RX\V3.04.00\Bin\rlink.exe -MAKEUD=DefaultBuild\RX1306BDFM_IDCODE_OTA.lk.ud -subcommand=DefaultBuild\RX1306BDFM_IDCODE_OTA.clnk
+Renesas Optimizing Linker Completed
+------ Build ended(Error:0, Warning:0)(RX1306BDFM_IDCODE_OTA, DefaultBuild) ------
+
+--- CommandFile 1 ---
+DefaultBuild\RX1306BDFM_IDCODE_OTA.clnk :
+-library=DefaultBuild\RX1306BDFM_IDCODE_OTA.lib
+-input=DefaultBuild\RX1306BDFM_IDCODE_OTA.obj
+-input=DefaultBuild\r_cg_hardware_setup.obj
+-input=DefaultBuild\r_smc_cgc.obj
+-input=DefaultBuild\r_smc_cgc_user.obj
+-input=DefaultBuild\r_smc_interrupt.obj
+-input=DefaultBuild\hwsetup.obj
+-input=DefaultBuild\dbsct.obj
+-input=DefaultBuild\lowlvl.obj
+-input=DefaultBuild\lowsrc.obj
+-input=DefaultBuild\mcu_locks.obj
+-input=DefaultBuild\resetprg.obj
+-input=DefaultBuild\r_bsp_common.obj
+-input=DefaultBuild\r_bsp_cpu.obj
+-input=DefaultBuild\r_bsp_interrupts.obj
+-input=DefaultBuild\r_bsp_locking.obj
+-input=DefaultBuild\r_bsp_mcu_startup.obj
+-input=DefaultBuild\r_bsp_software_interrupt.obj
+-input=DefaultBuild\r_rx_intrinsic_functions.obj
+-input=DefaultBuild\sbrk.obj
+-input=DefaultBuild\mcu_clocks.obj
+-input=DefaultBuild\mcu_init.obj
+-input=DefaultBuild\mcu_interrupts.obj
+-input=DefaultBuild\vecttbl.obj
+-input=DefaultBuild\r_flash_fcu.obj
+-input=DefaultBuild\r_flash_group.obj
+-input=DefaultBuild\r_flash_nofcu.obj
+-input=DefaultBuild\r_flash_rx.obj
+-input=DefaultBuild\r_flash_type1.obj
+-input=DefaultBuild\r_flash_type3.obj
+-input=DefaultBuild\r_flash_type4.obj
+-input=DefaultBuild\r_flash_type5.obj
+-input=DefaultBuild\Pin.obj
+-noprelink
+-output=DefaultBuild\RX1306BDFM_IDCODE_OTA.abs
+-vect=_undefined_interrupt_source_isr
+-list=DefaultBuild\RX1306BDFM_IDCODE_OTA.map
+-nooptimize
+-start=B_1,R_1,B_2,R_2,B,R,SU,SI,RPFRAM/00000004,PResetPRG/0FFFC0000,C_1,C_2,C,C$DSEC,C$BSEC,C$VECT,D_1,D_2,D,P,W_1,W_2,W,L,PFRAM/0FFFC0100,FIXEDVECT/FFFFFF80
+-rom=D=R,D_1=R_1,D_2=R_2,PFRAM=RPFRAM
+-nologo
+-end
+-input=DefaultBuild\RX1306BDFM_IDCODE_OTA.abs
+-output=DefaultBuild\RX1306BDFM_IDCODE_OTA.mot
+-form=stype
+-exit
+
+
+--- SHA1 hash value of output files ---
+C:\A_sw_workspace\csp_workplace\csp_811\RX1306BDFM_IDCODE_OTA\DefaultBuild\RX1306BDFM_IDCODE_OTA.abs: c294b9ca60efcd4f4732dc7d1569a5f0b0cc754b
+C:\A_sw_workspace\csp_workplace\csp_811\RX1306BDFM_IDCODE_OTA\DefaultBuild\RX1306BDFM_IDCODE_OTA.mot: 6b12e7e245f711243052b9190762c2160a03da4b
+
+
+--- System Information ---
+*OS Version
+ Microsoft Windows 11 Enterprise (-, 10.0.22631, WOW64)
+*Language
+ 中文(中国)
+*.NET Framework Version
+ Microsoft .NET Framework 4 [.NET 4.8 or later] (533320)
+
+--- Application Information ---
+*Product Name
+ CS+ for CC
+*Package Version
+ V8.11.00  [30 Nov 2023]
+*Version
+ V9.11.00.04 [30 Oct 2023]
+*Assembly Version
+ 3.12.10.1
+*Sales Area
+ Japan
+*Product License
+ Compiler V1 for RX (CC-RX) Node Locked License(permanent); Compiler Professional V2 for RX (CC-RX) Node Locked License(permanent); Compiler Professional V1 for RL78 (CC-RL) Node Locked License(permanent); Compiler Professional V3 for RX (CC-RX) Node Locked License(permanent); 
+*Execution Place
+ C:\Renesas\csp_v811\CS+\CC
+*Memory Usage
+ *Private Working Set
+  390 MB
+ *Number of GDI Objects
+  1905
+ *Number of USER Objects
+  1280
+ *Opened Files
+  2 editors, 2 files, 92 KB
+
+--- Build Tool Plug-in Information ---
+RH850 Build tool CC-RH Plug-in
+ *Version
+  V8.09.00.00 [07 Oct 2022]
+ *Assembly Version
+  1.1.10.12
+ *DLL File Name
+  BuildToolCCRH.dll
+RL78 Build tool CC-RL Plug-in
+ *Version
+  V8.11.00.00 [29 Sep 2023]
+ *Assembly Version
+  1.0.0.0
+ *DLL File Name
+  BuildToolCCRL.dll
+RX Build tool CC-RX Plug-in
+ *Version
+  V8.09.00.00 [07 Oct 2022]
+ *Assembly Version
+  3.12.10.1
+ *DLL File Name
+  BuildToolCCRX.dll
+RH850 Build tool GHS CCRH850 Plug-in
+ *Version
+  V1.08.00.00 [03 Apr 2023]
+ *Assembly Version
+  1.0.0.0
+ *DLL File Name
+  BuildToolGHSCCRH850.dll
+
+--- Debug Tool Plug-in Information ---
+Debugger Collection Plug-in
+ *Version
+  V8.11.00.03 [21 Nov 2023]
+ *Assembly Version
+  2.12.10.1
+ *DLL File Name
+  DebugToolCollection.dll
+
+--- Other Plug-in Information ---
+Debug Console Plug-in
+ *Version
+  V8.09.00.03 [24 Nov 2022]
+ *Assembly Version
+  8.9.0.0
+ *DLL File Name
+  DebugConsole.dll
+Quick and Effective tool solution - QE
+ *Version
+  V9.11.00.03 [13 Oct 2023]
+ *Assembly Version
+  1.15.10.16
+ *DLL File Name
+  InCarTools.dll
+Pin Configurator Plug-in
+ *Version
+  V1.54.01.01 [31 Jul 2014]
+ *Assembly Version
+  1.6.10.23
+ *DLL File Name
+  PinConfig.dll
+Program Analyzer Plug-in
+ *Version
+  V4.13.00.03 [24 May 2023]
+ *Assembly Version
+  3.12.11.9
+ *DLL File Name
+  ProgramAnalyzer.dll
+IronPython Console Plug-in
+ *Version
+  V1.47.00.02 [01 Nov 2023]
+ *Assembly Version
+  1.6.10.23
+ *DLL File Name
+  PythonConsole.dll
+Editor plug-in DLL
+ *Version
+  V1.19.00.01 [24 Oct 2022]
+ *Assembly Version
+  1.1.0.0
+ *DLL File Name
+  SEditor.dll
+Smart Configurator for RX Communication Plug-in
+ *Version
+  V1.02.28.01 [27 Aug 2025]
+ *Assembly Version
+  1.0.0.0
+ *DLL File Name
+  SmcCodePartRX.dll
+Stack Usage Tracer
+ *Version
+  V1.05.00.02 [30 Jul 2014]
+ *Assembly Version
+  1.30.11.15
+ *DLL File Name
+  Stk.dll
+Update Manager Plug-in
+ *Version
+  V2.03.00.02 [29 Oct 2018]
+ *Assembly Version
+  1.13.6.20
+ *DLL File Name
+  Update.dll
+
+Debug Tool Common Interface
+ *Version
+  V8.11.00.03 [21 Nov 2023]
+ *Assembly Version
+  3.12.10.1
+ *DLL File Name
+  CommonDebuggerInterface.dll
+Device Information Common Interface
+ *Version
+  V9.11.00.03 [13 Oct 2023]
+ *Assembly Version
+  3.0.0.0
+ *DLL File Name
+  DeviceInformation.dll
+
+--- Main Project Information ---
+C:\A_sw_workspace\csp_workplace\csp_811\RX1306BDFM_IDCODE_OTA\RX1306BDFM_IDCODE_OTA.mtpj
+Microcontroller Information
+ *R5F51306BxFM
+  *File Name: Version
+   RX_Productlist.xml: V3.180000
+   R5F51306BxFM_common.xml: V3.18.00
+   -: -
+   -: -
+   RX130.ddi: 2.00B
+  
+
+Build Tool Information
+ *CC-RX
+   * Version of plug-in(*.dll)
+     V8.11.00.01 [13 Oct 2023]
+   * The Version of the Compiler Package
+     V3.04.00
+  
+
+Debug Tool Information
+ *RX E2 Lite
+  Debugger Library V8.11.00.03 [21 Nov 2023]
+  
+
+Other Tool Information
+ *None
+
+ *None
+
+ *Program Analyzer
+  *Version
+   V4.13.00.03 [24 May 2023]
+
+ *Smart Configurator
+
